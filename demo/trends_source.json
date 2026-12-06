@@ -8,5 +8,7 @@
     "TSLA": "TSLA stock"
   },
   "raw_sha256": "731f4977d2742193fff99e217d7de049ddf1336d60f30115e36a64fd3bcd5b37",
-  "normalized_sha256": "999dc5f049a3b5847d43362b60a28c91e676dffd57fb417efbcdf8f9472705f4"
+  "normalized_sha256": "999dc5f049a3b5847d43362b60a28c91e676dffd57fb417efbcdf8f9472705f4",
+  "repository_lf_sha256": "69636b0b37ffc0182f66be16302e750eaf2ef29f0d975bdf0db3d7565448737e"
 }
+
