@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-06",
+  "status": "ready_for_repository_creation",
+  "public_url": null,
+  "approved_scope": "free_demo_web_and_postgres_only",
+  "paid_cron_created": false,
+  "external_api_calls_enabled": false,
+  "verified_demo_rows": 468,
+  "local_unit_tests_passed": 13,
+  "streamlit_apptest_passed": true,
+  "postgres_integration_verified": false,
+  "browser_render_verified": false,
+  "next_step": "GitHub browser login, repository creation, CI, Render deployment"
+}

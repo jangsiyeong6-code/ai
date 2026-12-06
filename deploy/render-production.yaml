@@ -1,0 +1,46 @@
+# Costs require a reviewed plan before applying. Set repository root to SignalScopeWeb.
+services:
+  - type: web
+    name: signalscope-web
+    runtime: python
+    plan: 1c-2g
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    preDeployCommand: python jobs.py --init --seed-demo
+    startCommand: python start.py
+    healthCheckPath: /_stcore/health
+    autoDeployTrigger: off
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.12
+      - key: DATABASE_URL
+        fromDatabase:
+          name: signalscope-db
+          property: connectionString
+      - key: DATABASE_READ_URL
+        sync: false
+  - type: cron
+    name: signalscope-collector
+    runtime: python
+    plan: 1c-2g
+    region: singapore
+    schedule: "17 * * * *"
+    buildCommand: pip install -r requirements.txt
+    startCommand: python jobs.py
+    autoDeployTrigger: off
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.12
+      - key: DATABASE_URL
+        fromDatabase:
+          name: signalscope-db
+          property: connectionString
+databases:
+  - name: signalscope-db
+    databaseName: signalscope
+    user: signalscope
+    plan: 0.1c-256mb
+    diskSizeGB: 1
+    storageAutoscalingEnabled: false
+    region: singapore
+    ipAllowList: []

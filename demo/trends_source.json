@@ -1,0 +1,12 @@
+{
+  "retrieved_at": "2026-12-06T08:01:34.5796895Z",
+  "source_url": "https://trends.google.com/trends/explore?date=2023-01-01%202025-12-31&geo=US&q=AMD%20stock,NVDA%20stock,TSLA%20stock",
+  "query_end": "2025-12-31",
+  "terms": {
+    "AMD": "AMD stock",
+    "NVDA": "NVDA stock",
+    "TSLA": "TSLA stock"
+  },
+  "raw_sha256": "731f4977d2742193fff99e217d7de049ddf1336d60f30115e36a64fd3bcd5b37",
+  "normalized_sha256": "999dc5f049a3b5847d43362b60a28c91e676dffd57fb417efbcdf8f9472705f4"
+}
