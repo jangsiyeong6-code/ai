@@ -12,7 +12,7 @@ def seed_demo(store):
     folder = Path(__file__).parent / 'demo'
     meta = json.loads((folder / 'trends_source.json').read_text())
     path = folder / 'trends.csv'
-    if hashlib.sha256(path.read_bytes()).hexdigest() not in (meta['normalized_sha256'], meta['repository_lf_sha256']):
+    if hashlib.sha256(path.read_bytes()).hexdigest() not in (meta['normalized_sha256'], meta['repository_utf8_sha256']):
         raise ValueError('demo_hash_mismatch')
     config = store.rows("SELECT config FROM sources WHERE id='google_trends'")[0]['config']
     rows = []
